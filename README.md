@@ -8,8 +8,8 @@ I design FPGA accelerators and digital IP in SystemVerilog, and take them throug
 
 | Project | Result | Target platform |
 |---|---|---|
-| [ML-DSA signature accelerator](https://github.com/Naved15Hasan/mldsa-accelerator) | Post-quantum signatures (FIPS 204). Signs in 154 µs and verifies in 48 µs at ML-DSA-44, at 150 MHz. | Artix-7, on the board |
-| [1080p H.264 decoder](https://github.com/Naved15Hasan/h264-decoder-zcu102) | Decodes 1080p film clips at a median of 44.7 fps in FPGA logic, at 200 MHz. Team project. | ZCU102, on the board |
+| [ML-DSA signature accelerator](https://github.com/Naved15Hasan/mldsa-accelerator) | Post-quantum signatures (FIPS 204). Signs in 154 µs and verifies in 48 µs at ML-DSA-44, at 150 MHz. | Artix-7 |
+| [1080p H.264 decoder](https://github.com/Naved15Hasan/h264-decoder-zcu102) | Decodes 1080p film clips at a median of 44.7 fps in FPGA logic, at 200 MHz. Team project. | ZCU102 |
 | PCIe Gen3 x4 endpoint IP (private) | PIPE to AXI4-Stream. All 3,782 random-seed UVM regression runs pass. | No board yet, verified in simulation |
 
 ## Tools
